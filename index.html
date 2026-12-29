@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="unaizahpedia-version" content="834-شاشتان-30-12" />
+<meta name="unaizahpedia-version" content="834-يوزر-وكلمة-سر-30-12" />
 <meta name="description" content="موسوعة عنيزة Unaizah Encyclopedia — موسوعة عنيزة: تاريخها وأحياؤها ومزارعها القديمة وأسرها وتراثها، بالعربية والإنجليزية." />
 <link rel="icon" href="data:," />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2727,7 +2727,7 @@ function videosView(sub){
       '<h1 class="page-title serif"><span class="sec-ico">'+icon(ICONS.video)+'</span>'+
       L("فيديو عن عنيزة","A video about Unaizah")+'</h1>'+
       '<p class="page-desc">'+L("اضغط زر التشغيل، وبعد ظهور المشغّل اضغط زر التشغيل في وسطه لتشاهد هنا داخل موسوعة عنيزة دون فتح يوتيوب، وبعده ارجع بزر الرجوع إلى قائمة الفيديوهات. المشغّل يحتاج اتصالًا بالإنترنت. إن ظهرت داخل المشغّل رسالة أن التشغيل على مواقع أخرى معطّل من مالك الفيديو، فأخبرنا بنصها.","Press play, then press the play button in the centre of the player to watch here inside Unaizah Encyclopedia without opening YouTube, then return with the back button to the videos list. The player needs an internet connection. If the player shows that playback on other sites is disabled by the video owner, tell us its exact wording.")+'</p>'+
-      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-شاشتان-30-12</p>'+
+      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-يوزر-وكلمة-سر-30-12</p>'+
       '<div id="video-player" style="position:relative;width:100%;max-width:56rem;margin:1rem auto;aspect-ratio:16/9;background:#000;border-radius:.8rem;overflow:hidden">'+
       '<button type="button" data-action="video-play" aria-label="'+esc(L("تشغيل الفيديو هنا داخل موسوعة عنيزة","Play the video here inside Unaizah Encyclopedia"))+'" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;color:#fff;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;padding:1rem;text-align:center">'+
       '<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;border-radius:50%;background:#c00;color:#fff;font-size:1.8rem;line-height:1">\u25B6</span>'+
@@ -2852,7 +2852,7 @@ function footerHtml(){
     L("محتوى موسوعة عنيزة محمي، ولا يجوز نسخه أو إعادة نشره دون إذن.",
       "Unaizah Encyclopedia content is protected and may not be copied or republished without permission.")+'</span>'+
     '<span class="foot-version">'+L("بصمة النسخة: ","Version fingerprint: ")+
-    '834-شاشتان-30-12</span>'+
+    '834-يوزر-وكلمة-سر-30-12</span>'+
     '</div></footer>';
 }
 function bottomBarHtml(){
@@ -3790,6 +3790,7 @@ body.unz-member-on{padding-top:58px}
     <li>الصور لا تُقبل إلا بإذن صاحبها أو بترخيص مفتوح، مع ذكر اسم المصور والترخيص والمصدر.</li>
     <li>يُشترط الاسم الحقيقي ووسيلة تواصل حقيقية (جوال واتساب أو إيميل) يمكن الوصول إليها.</li>
     <li>للأدمن قبول طلب الاشتراك أو رفضه مع بيان السبب، وله إيقاف أي مشارك يخالف هذه الشروط.</li>
+    <li>بعد موافقة الأدمن يرسل للمشارك اليوزر وكلمة السر، ويغيّرها المشارك عند أول دخول.</li>
    </ol>
    <button class="sb-btn" id="sb-agree" type="button">أوافق على الشروط</button>
    <button class="sb-btn sb-ghost" id="sb-terms-cancel" type="button">رجوع / إلغاء</button>
@@ -3807,23 +3808,15 @@ body.unz-member-on{padding-top:58px}
    <label>اليوزر (رقم الجوال أو الإيميل)<input type="text" id="sb-username" autocomplete="username" placeholder="05xxxxxxxx أو name@example.com"></label>
    <label>كلمة السر<input type="password" id="sb-password" autocomplete="current-password"></label>
    <button class="sb-btn sb-big" id="sb-user-enter" type="button">دخول</button>
-   <button class="sb-link" id="sb-forgot" type="button">نسيت كلمة سرك؟ ادخل برقمك الخاص</button>
+   <button class="sb-link" id="sb-forgot" type="button">نسيت كلمة سرك؟ راجع الأدمن يعيد تعيينها لك</button>
    <p class="sb-screen-msg" id="sb-msg-login" aria-live="polite"></p>
    <button class="sb-btn sb-ghost" id="sb-login-back" type="button">رجوع</button>
   </div>
   <div class="sb-screen" id="sb-screen-first" style="display:none">
    <h2>أول مرة</h2>
-   <button class="sb-btn sb-big" id="sb-first-code" type="button">عندي رقم خاص</button>
-   <button class="sb-btn sb-big" id="sb-first-new" type="button">مشارك جديد</button>
+   <p>سجّل طلبك، وإذا وافق الأدمن يرسل لك اليوزر وكلمة السر.</p>
+   <button class="sb-btn sb-big" id="sb-first-new" type="button">تسجيل طلب مشاركة</button>
    <button class="sb-btn sb-ghost" id="sb-first-back" type="button">رجوع</button>
-  </div>
-  <div class="sb-screen" id="sb-screen-code" style="display:none">
-   <h2>عندي رقم خاص</h2>
-   <p>ادخل برقمك الخاص لتعيين كلمة سرك أول مرة، أو إعادة تعيينها إن نسيتها.</p>
-   <label>رقمك الخاص<input type="text" id="sb-code" placeholder="UNZ-XXXXXXXXXXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" style="direction:ltr;text-align:center"></label>
-   <button class="sb-btn sb-big" id="sb-enter" type="button">متابعة</button>
-   <p class="sb-screen-msg" id="sb-msg-code" aria-live="polite"></p>
-   <button class="sb-btn sb-ghost" id="sb-code-back" type="button">رجوع</button>
   </div>
   <div class="sb-screen" id="sb-screen-new" style="display:none">
    <h2>مشارك جديد</h2>
@@ -3913,33 +3906,10 @@ function sbValid(method,contact){
   if(method==="email")return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
   return /^05\d{8}$/.test(contact.replace(/[\s-]/g,"")); }
 function sbChannel(method){ return method==="email"?"email":"whatsapp"; }
-var SB_STATUS={pending:"بانتظار موافقة الأدمن",approved:"معتمد",rejected:"مرفوض",suspended:"موقوف مؤقتًا",deleted:"محذوف مؤقتًا"};
-function sbNormCode(raw){var s=String(raw==null?"":raw)
-  .replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c);})
-  .replace(/[۰-۹]/g,function(c){return "۰۱۲۳۴۵۶۷۸۹".indexOf(c);})
-  .replace(/[​-‍﻿]/g,"").toUpperCase();
-  var m=s.match(/UNZ[^A-Z0-9]*([A-Z0-9]{12})/); if(m)return "UNZ-"+m[1];
-  var a=s.replace(/[^A-Z0-9]/g,"");
-  if(/^UNZ[A-Z0-9]{12}$/.test(a))return "UNZ-"+a.slice(3);
-  if(/^[A-Z0-9]{12}$/.test(a))return "UNZ-"+a;
-  return a;}
 function sbStatusOf(d){return String((d&&d.status)||"").trim().toLowerCase();}
-function sbEnterMessage(d){var name=(d&&d.name)||"المشارك",st=sbStatusOf(d);
-  if(st==="approved")return "أهلًا "+name+"، أنت مشارك معتمد. دخلت باسمك، وتقدر تقترح إضافة أو تعديلًا تحت.";
-  if(st==="suspended")return "أهلًا "+name+"، اشتراكك موقوف مؤقتًا، راجع الأدمن.";
-  if(st==="deleted")return "أهلًا "+name+"، حسابك محذوف مؤقتًا، راجع الأدمن.";
-  if(st==="rejected")return "أهلًا "+name+"، طلبك مرفوض"+(d.rejection_reason?" — السبب: "+d.rejection_reason:"")+". راجع الأدمن إن بغيت تعيد الطلب.";
-  if(st==="pending")return "أهلًا "+name+"، طلبك بانتظار موافقة الأدمن. الدخول والاقتراح بعد الموافقة فقط.";
-  return "أهلًا "+name+"، حالتك: "+(SB_STATUS[st]||st||"غير معروفة")+". راجع الأدمن.";}
+var SB_STATUS={pending:"بانتظار موافقة الأدمن",approved:"معتمد",rejected:"مرفوض",suspended:"موقوف مؤقتًا",deleted:"محذوف مؤقتًا"};
 
-
-function sbCopyBtn(code){return '<button class="sb-btn sb-copy-code" type="button" data-copy-code="'+sbEsc(code)+'">نسخ الرقم الخاص</button>';}
-function sbCopyCode(btn){var code=btn.getAttribute("data-copy-code")||"";function done(){btn.textContent="تم نسخ الرقم الخاص";setTimeout(function(){btn.textContent="نسخ الرقم الخاص";},2000);}
- function fallback(){var ta=document.createElement("textarea");ta.value=code;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,code.length);try{document.execCommand("copy");done();}catch(e){btn.textContent="انسخ الرقم يدويًا";setTimeout(function(){btn.textContent="نسخ الرقم الخاص";},2500);}document.body.removeChild(ta);}
- if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,fallback);}else fallback();}
-document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("[data-copy-code]"):null;if(b)sbCopyCode(b);});
 function $(id){return document.getElementById(id);}
-var sbCodeBackTo="first";
 function sbShowScreen(name){
   document.querySelectorAll(".sb-screen").forEach(function(el){
     el.style.display=(el.id==="sb-screen-"+name)?"":"none";});
@@ -3967,26 +3937,20 @@ $("sb-choice-member").addEventListener("click",function(){sbShowScreen("login");
 $("sb-choice-first").addEventListener("click",function(){sbShowScreen("first");});
 $("sb-login-back").addEventListener("click",function(){sbShowScreen("choice");});
 $("sb-first-back").addEventListener("click",function(){sbShowScreen("choice");});
-$("sb-first-code").addEventListener("click",function(){sbCodeBackTo="first";sbShowScreen("code");});
 $("sb-first-new").addEventListener("click",function(){sbShowScreen("new");});
-$("sb-code-back").addEventListener("click",function(){sbShowScreen(sbCodeBackTo);});
 $("sb-new-back").addEventListener("click",function(){sbShowScreen("first");});
-$("sb-forgot").addEventListener("click",function(){sbCodeBackTo="login";sbShowScreen("code");});
+$("sb-forgot").addEventListener("click",function(){msg("نسيت كلمة سرك؟ راجع الأدمن يعيد تعيينها لك ويرسلها لك.");});
 [$("sb-username"),$("sb-password")].forEach(function(el){
   el.addEventListener("keydown",function(e){if(e.key==="Enter")$("sb-user-enter").click();});});
-$("sb-code").addEventListener("keydown",function(e){if(e.key==="Enter")$("sb-enter").click();});
 document.querySelectorAll('input[name="sb-method"]').forEach(function(r){
   r.addEventListener("change",function(){
     var v=document.querySelector('input[name="sb-method"]:checked').value;
     $("sb-phone-wrap").style.display=v==="phone"?"":"none";
     $("sb-email-wrap").style.display=v==="email"?"":"none"; }); });
 
-/* ===== وضع المشارك: تصفح كمشارك + اقتراح تعديل/إضافة + كلمة سر =====
-   اليوزر = الجوال أو الإيميل المسجل به. أول دخول بالرقم الخاص يعيّن كلمة
-   السر، وبعدها الدخول باليوزر + كلمة السر. الجلسة المحلية تحفظ الرقم
-   الخاص والاسم فقط (unz-member) ولا تحفظ كلمة السر أبدًا. */
+/* وضع المشارك: اليوزر = الجوال أو الإيميل، وكلمة السر يولّدها النظام عند موافقة الأدمن ويرسلها الأدمن. الجلسة المحلية رمز جلسة غير ظاهر ولا تحفظ كلمة السر. */
 var UNZ_MEMBER_KEY="unz-member";
-var unzMember=null, unzPendingAuth=null, unzPassMode="change";
+var unzMember=null, unzMustChange=null;
 
 function unzMemberMsg(t,ok){msg(t);}
 function unzCloseEntryPanel(){$("sb-panel").classList.remove("open");}
@@ -4003,21 +3967,21 @@ function unzNotice(t){var n=$("unz-member-notice");if(!n)return;
   $("unz-member-notice-text").textContent=t||"";
   n.classList.toggle("open",!!t);}
 function unzSaveSession(){try{
-  if(unzMember)localStorage.setItem(UNZ_MEMBER_KEY,JSON.stringify({code:unzMember.code,name:unzMember.name}));
+  if(unzMember)localStorage.setItem(UNZ_MEMBER_KEY,JSON.stringify({sessionToken:unzMember.sessionToken,name:unzMember.name,username:unzMember.username}));
   else localStorage.removeItem(UNZ_MEMBER_KEY);}catch(e){}}
 function unzLoadSession(){try{var d=JSON.parse(localStorage.getItem(UNZ_MEMBER_KEY)||"null");
-  if(d&&/^UNZ-[A-Z0-9]{12}$/.test(d.code||""))return {code:d.code,name:d.name||"المشارك"};}catch(e){}return null;}
+  if(d&&d.sessionToken)return {sessionToken:d.sessionToken,name:d.name||"المشارك",username:d.username||""};}catch(e){}return null;}
 function unzShowBar(){var bar=$("unz-member-bar");if(!bar)return;
   if(unzMember){$("unz-member-name").textContent=unzMember.name;
     bar.classList.add("open");document.body.classList.add("unz-member-on");}
   else{bar.classList.remove("open");document.body.classList.remove("unz-member-on");}}
-function unzEnterMemberMode(code,name,restore){
-  unzMember={code:code,name:name||"المشارك"};unzPendingAuth=null;
+function unzEnterMemberMode(sessionToken,name,restore,username){
+  unzMember={sessionToken:sessionToken,name:name||"المشارك",username:username||""};
   unzSaveSession();unzShowBar();unzScanArticles();
   if(!restore)unzCloseEntryPanel();
 }
 function unzExitMemberMode(notice){
-  unzMember=null;unzPendingAuth=null;unzSaveSession();unzShowBar();
+  unzMember=null;unzSaveSession();unzShowBar();
   $("unz-prop-panel").classList.remove("open");
   document.querySelectorAll(".unz-edit-btn").forEach(function(b){b.remove();});
   if(notice)unzNotice(notice);
@@ -4056,7 +4020,7 @@ function unzRenderMine(d){
 }
 function unzLoadMine(){
   if(!unzMember)return Promise.resolve();
-  return sbRpc("unaizahpedia_my_proposals",{p_code:unzMember.code})
+  return sbRpc("unaizahpedia_my_proposals_session",{p_token:unzMember.sessionToken})
     .then(unzRenderMine)
     .catch(function(e){$("unz-prop-mine").innerHTML="<p>"+sbEsc(e.message)+"</p>";});
 }
@@ -4066,52 +4030,62 @@ function unzOpenMine(){
   $("unz-prop-mine").innerHTML="<p>جارٍ جلب مقترحاتك…</p>";
   unzLoadMine();
 }
-function unzOpenPassword(mode,pending){
-  unzPassMode=mode;unzPendingAuth=pending||null;
-  $("unz-prop-mine").innerHTML="";
-  var head=mode==="set"?"عيّن كلمة سرك":(mode==="reset"?"إعادة تعيين كلمة السر":"تغيير كلمة السر");
-  unzOpenPanel(head,false,true);
-  $("unz-pass-note").textContent=
-    mode==="set"?"أنت مشارك معتمد. عيّن كلمة سرك بنفسك الآن: بعدها تدخل كل مرة برقم جوالك أو إيميلك (اليوزر) + كلمة سرك، بدل الرقم الخاص.":
-    mode==="reset"?"دخلت برقمك الخاص، فتقدر تعيد تعيين كلمة سرك الآن، وبعدها تدخل برقم جوالك أو إيميلك + كلمة السر الجديدة.":
-    "اكتب كلمة سرك الحالية ثم الجديدة. اليوزر يبقى رقم جوالك أو إيميلك كما هو.";
-  $("unz-pass-current-wrap").style.display=mode==="change"?"":"none";
-  $("unz-pass-current").value="";$("unz-pass-new").value="";$("unz-pass-confirm").value="";
-  $("unz-pass-send").textContent=mode==="change"?"تغيير كلمة السر":"حفظ كلمة السر والدخول كمشارك";
-  (mode==="change"?$("unz-pass-current"):$("unz-pass-new")).focus();
+function unzOpenPassword(){
+  if(unzMustChange){
+    $("unz-prop-mine").innerHTML="";
+    unzOpenPanel("غيّر كلمة سرك",false,true);
+    $("unz-pass-note").textContent="هذه أول مرة تدخل بكلمة السر التي أرسلها لك الأدمن. لازم تغيّرها الآن لكلمة سر من عندك، وبعدها تدخل كمشارك.";
+    $("unz-pass-current-wrap").style.display="none";
+    $("unz-pass-current").value=unzMustChange.currentPassword;
+    $("unz-pass-new").value="";$("unz-pass-confirm").value="";
+    $("unz-pass-send").textContent="تغيير كلمة السر والدخول كمشارك";
+    $("unz-pass-new").focus();
+    return;
+  }
+  if(!unzMember)return;
+  sbRpc("unaizahpedia_check_member_session",{p_token:unzMember.sessionToken}).then(function(d){
+    if(!d||!d.found||sbStatusOf(d)!=="approved"){
+      unzExitMemberMode((d&&d.message)||"انتهت جلسة المشارك، ادخل باليوزر وكلمة السر.");
+      return;
+    }
+    $("unz-prop-mine").innerHTML="";
+    unzOpenPanel("تغيير كلمة السر",false,true);
+    $("unz-pass-note").textContent="اكتب كلمة سرك الحالية ثم الجديدة. اليوزر يبقى رقم جوالك أو إيميلك كما هو.";
+    $("unz-pass-current-wrap").style.display="";
+    $("unz-pass-current").value="";$("unz-pass-new").value="";$("unz-pass-confirm").value="";
+    $("unz-pass-send").textContent="تغيير كلمة السر";
+    $("unz-pass-current").focus();
+  }).catch(function(e){unzNotice("تعذّر التحقق من جلسة المشارك. "+e.message);});
 }
 $("unz-pass-send").addEventListener("click",function(){
-  var nw=$("unz-pass-new").value,cf=$("unz-pass-confirm").value;
+  if(!unzMember&&!unzMustChange){unzPropMsg("ادخل كمشارك أولًا.");return;}
+  var cur=$("unz-pass-current").value,nw=$("unz-pass-new").value,cf=$("unz-pass-confirm").value;
+  if(!cur){unzPropMsg("اكتب كلمة سرك الحالية أولًا.");return;}
   if(nw.length<8){unzPropMsg("كلمة السر لازم 8 أحرف على الأقل.");return;}
   if(nw!==cf){unzPropMsg("تأكيد كلمة السر ما طابق كلمة السر الجديدة.");return;}
+  if(nw===cur){unzPropMsg("كلمة السر الجديدة لازم تختلف عن كلمة السر التي أرسلها الأدمن.");return;}
   var btn=this;btn.disabled=true;unzPropMsg("جارٍ حفظ كلمة السر…");
-  var done=function(r){
-    btn.disabled=false;
+  sbRpc("unaizahpedia_change_member_password_by_session",{p_token:(unzMustChange?unzMustChange.sessionToken:unzMember.sessionToken),p_current_password:cur,p_new_password:nw})
+  .then(function(r){btn.disabled=false;
     if(!r||r.ok!==true){unzPropMsg((r&&r.message)||"تعذّر حفظ كلمة السر.");return;}
     $("unz-pass-new").value="";$("unz-pass-confirm").value="";$("unz-pass-current").value="";
-    if(unzPassMode==="change"){unzPropMsg(r.message||"تم تغيير كلمة سرك.");return;}
-    var p=unzPendingAuth||{};
-    $("unz-prop-panel").classList.remove("open");
-    unzEnterMemberMode(p.code,p.name);
-    unzNotice("تم حفظ كلمة سرك، ودخلت كمشارك. المرة الجاية ادخل برقم جوالك أو إيميلك + كلمة سرك.");
-  };
-  var fail=function(e){btn.disabled=false;unzPropMsg(e.message);};
-  if(unzPassMode==="set"&&unzPendingAuth){
-    sbRpc("unaizahpedia_set_member_password",{p_code:unzPendingAuth.code,p_password:nw}).then(done,fail);
-  }else if(unzPassMode==="reset"&&unzPendingAuth){
-    sbRpc("unaizahpedia_change_member_password",{p_code:unzPendingAuth.code,p_current_password:"",p_new_password:nw}).then(done,fail);
-  }else if(unzMember){
-    var cur=$("unz-pass-current").value;
-    if(!cur){btn.disabled=false;unzPropMsg("اكتب كلمة سرك الحالية أولًا.");return;}
-    sbRpc("unaizahpedia_change_member_password",{p_code:unzMember.code,p_current_password:cur,p_new_password:nw}).then(done,fail);
-  }else{btn.disabled=false;unzPropMsg("ادخل كمشارك أولًا.");}
+    if(unzMustChange){
+      var mc=unzMustChange;unzMustChange=null;
+      $("unz-prop-panel").classList.remove("open");
+      unzEnterMemberMode(r.session_token||mc.sessionToken,mc.name,false,mc.username);
+      unzNotice("تم تغيير كلمة سرك، ودخلت كمشارك.");
+      return;
+    }
+    if(r.session_token){unzMember.sessionToken=r.session_token;unzSaveSession();}
+    unzPropMsg(r.message||"تم تغيير كلمة سرك.");
+  }).catch(function(e){btn.disabled=false;unzPropMsg(e.message);});
 });
 $("unz-prop-send").addEventListener("click",function(){
   if(!unzMember){unzPropMsg("ادخل كمشارك أولًا.");return;}
   var title=$("unz-prop-title").value.trim(),body=$("unz-prop-body").value.trim();
   if(!title||!body){unzPropMsg("العنوان والنص مطلوبان.");return;}
   var btn=this;btn.disabled=true;unzPropMsg("جارٍ إرسال الاقتراح…");
-  sbRpc("unaizahpedia_submit_proposal",{p_code:unzMember.code,p_type:$("unz-prop-type").value,
+  sbRpc("unaizahpedia_submit_proposal_session",{p_token:unzMember.sessionToken,p_type:$("unz-prop-type").value,
     p_title:title,p_section:$("unz-prop-section").value,
     p_body:$("unz-prop-body").value,p_sources:$("unz-prop-sources").value})
   .then(function(r){btn.disabled=false;
@@ -4120,15 +4094,14 @@ $("unz-prop-send").addEventListener("click",function(){
   .catch(function(e){btn.disabled=false;unzPropMsg(e.message);});
 });
 $("unz-prop-close").addEventListener("click",function(){
+  if(unzMustChange){unzPropMsg("لازم تغيّر كلمة سرك أولًا قبل الدخول كمشارك.");return;}
   $("unz-prop-panel").classList.remove("open");
-  if(unzPendingAuth&&!unzMember)unzNotice("ما دخلت كمشارك بعد: عيّن كلمة سرك أول مرة برقمك الخاص، أو ادخل برقم جوالك/إيميلك وكلمة سرك إن سبق عيّنتها.");
-  unzPendingAuth=null;
 });
 $("unz-prop-panel").addEventListener("click",function(e){
   if(e.target===this)$("unz-prop-close").click();});
 $("unz-member-new").addEventListener("click",function(){unzOpenProposal("new","","","","");});
 $("unz-member-mine").addEventListener("click",unzOpenMine);
-$("unz-member-password").addEventListener("click",function(){if(unzMember)unzOpenPassword("change",null);});
+$("unz-member-password").addEventListener("click",function(){if(unzMember)unzOpenPassword();});
 $("unz-member-logout").addEventListener("click",function(){
   unzExitMemberMode("خرجت من وضع المشارك، ورجعت زائرًا (قراءة وبحث فقط).");});
 $("unz-member-notice-close").addEventListener("click",function(){unzNotice("");});
@@ -4223,9 +4196,9 @@ if(typeof MutationObserver!=="undefined"&&document.body){
   }).observe(document.body,{childList:true,subtree:true});
 }
 /* ---- نتيجة التسجيل/إعادة التسجيل بالحالة الحقيقية ---- */
-function unzStatusNote(st,reason){
-  if(st==="approved")return "أنت مشارك معتمد.";
-  if(st==="pending")return "طلبك مسجل وبانتظار موافقة الأدمن. الدخول والاقتراح بعد الموافقة فقط.";
+function unzStatusNote(st,reason,passSet){
+  if(st==="approved")return passSet?"أنت مشارك معتمد. ادخل باليوزر (رقم جوالك أو إيميلك) وكلمة سرك من شاشة «أنا مشارك».":"أنت مشارك معتمد، وبانتظار أن ينشئ الأدمن كلمة سرك ويرسلها لك.";
+  if(st==="pending")return "طلبك وصل وبانتظار موافقة الأدمن. إذا وافق يرسل لك اليوزر وكلمة السر.";
   if(st==="suspended")return "اشتراكك موقوف مؤقتًا، راجع الأدمن.";
   if(st==="deleted")return "حسابك محذوف مؤقتًا، راجع الأدمن.";
   if(st==="rejected")return "طلبك مرفوض"+(reason?" — السبب: "+reason:"")+". راجع الأدمن إن بغيت يعيد النظر.";
@@ -4233,51 +4206,19 @@ function unzStatusNote(st,reason){
 }
 function unzRenderRegister(d,enteredName,contact){
   d=d||{};
-  var st=sbStatusOf(d),code=d.code||"",name=d.name||enteredName||"المشارك",
-      reason=d.rejection_reason||"",passSet=d.password_set===true;
-  var note=unzStatusNote(st,reason);
+  var st=sbStatusOf(d),reason=d.rejection_reason||"",passSet=d.password_set===true;
+  var note=d.message||unzStatusNote(st,reason,passSet);
+  unzMemberMsg(note,st==="approved"||st==="pending");
+  var html='<p>'+sbEsc(note)+'</p>';
   if(st==="approved"&&passSet)
-    note="أنت مشارك معتمد، وسبق عيّنت كلمة سرك. ادخل برقم جوالك أو إيميلك + كلمة سرك من شاشة «أنا مشارك».";
-  unzMemberMsg(note+(code?" رقمك الخاص: "+code:""),st==="approved"||st==="pending");
-  var html="";
-  if(code){
-    html='<p><b>رقمك الخاص — احتفظ به:</b></p><div class="sb-code" dir="ltr">'+sbEsc(code)+'</div>'+sbCopyBtn(code);
-    if(st==="approved")
-      html+='<p>أنت مشارك معتمد. اضغط «دخول كمشارك» وستعيّن كلمة سرك أول مرة، وبعدها تدخل برقم جوالك أو إيميلك + كلمة سرك.</p>'+
-        '<button class="sb-btn" id="unz-enter-member" type="button">دخول كمشارك</button>';
-    else if(st==="pending")
-      html+='<p>الدخول والاقتراح بعد موافقة الأدمن فقط، ولم يُرسل أي كود واتساب أو إيميل.</p>';
-    else
-      html+='<p>'+sbEsc(note)+'</p>';
-  }else if(st==="approved"&&passSet){
-    html='<p>'+sbEsc(note)+'</p>'+
-      '<button class="sb-btn" id="unz-goto-login" type="button">دخول كمشارك</button>';
-  }else{
-    html='<p>'+sbEsc(note)+'</p>';
-  }
+    html+='<button class="sb-btn" id="unz-goto-login" type="button">دخول كمشارك</button>';
   $("sb-result").innerHTML=html;
-  var eb=$("unz-enter-member");
-  if(eb)eb.addEventListener("click",function(){
-    unzCloseEntryPanel();
-    unzOpenPassword("set",{code:code,name:name});
-  });
   var gb=$("unz-goto-login");
   if(gb)gb.addEventListener("click",function(){unzGotoUserLogin(contact);});
-  if(code||(st==="approved"&&passSet))
-    $("sb-result").scrollIntoView({behavior:"smooth",block:"center"});
+  $("sb-result").scrollIntoView({behavior:"smooth",block:"center"});
 }
-function unzVerifyRegister(d,enteredName,contact){
-  /* الخادم الحي قد يكون بنسخة SQL أقدم تعيد pending لمعتمد؛ نتحقق بالرقم
-     الخاص نفسه من الحالة الحقيقية قبل عرض أي رسالة انتظار. */
-  if(d&&d.code){
-    sbRpc("unaizahpedia_check_member",{p_code:d.code}).then(function(c){
-      if(c&&c.found)unzRenderRegister({status:c.status,name:c.name,code:d.code,
-        rejection_reason:c.rejection_reason,password_set:c.password_set===true},enteredName,contact);
-      else unzRenderRegister(d,enteredName,contact);
-    }).catch(function(){unzRenderRegister(d,enteredName,contact);});
-  }else unzRenderRegister(d,enteredName,contact);
-}
-/* ---- دخول باليوزر + كلمة السر / بالرقم الخاص أول مرة ---- */
+function unzVerifyRegister(d,enteredName,contact){unzRenderRegister(d,enteredName,contact);}
+/* ---- دخول باليوزر + كلمة السر فقط ---- */
 function unzUserLogin(identifier,password){
   if(!identifier){unzMemberMsg("اكتب رقم جوالك أو إيميلك أولًا.");return;}
   if(!password){unzMemberMsg("اكتب كلمة سرك أولًا.");return;}
@@ -4286,36 +4227,28 @@ function unzUserLogin(identifier,password){
   .then(function(d){
     if(!d||!d.found){unzMemberMsg("هذا اليوزر غير مسجل. تأكد أنك كتبت رقم الجوال أو الإيميل الذي سجلت به.");return;}
     var st=sbStatusOf(d);
-    if(st!=="approved"){unzMemberMsg(unzStatusNote(st,d.rejection_reason));return;}
-    if(d.ok!==true||!d.code){unzMemberMsg(d.message||"كلمة السر غلط.");return;}
+    if(st!=="approved"){unzMemberMsg(d.message||unzStatusNote(st,d.rejection_reason,d.password_set===true));return;}
+    if(d.ok!==true||!d.session_token){unzMemberMsg(d.message||"كلمة السر غلط.");return;}
+    if(d.must_change_password===true){
+      unzMustChange={sessionToken:d.session_token,name:d.name,username:d.username||identifier,currentPassword:password};
+      unzMemberMsg("أهلًا "+(d.name||"المشارك")+"، لازم تغيّر كلمة سرك أولًا.",true);
+      unzCloseEntryPanel();unzOpenPassword();return;
+    }
     unzMemberMsg("أهلًا "+(d.name||"المشارك")+"، أنت مشارك معتمد ودخلت كمشارك.",true);
-    unzEnterMemberMode(d.code,d.name);
-  }).catch(function(e){unzMemberMsg(e.message);});
-}
-function unzCodeLogin(code){
-  if(!code){unzMemberMsg("اكتب رقمك الخاص أولًا.");return;}
-  unzMemberMsg("جارٍ التحقق…",true);
-  if(!/^UNZ-[A-Z0-9]{12}$/.test(code)){unzMemberMsg("الرقم الخاص ناقص أو غير صحيح الصيغة. الصقه كاملًا مثل UNZ-XXXXXXXXXXXX أو اضغط زر النسخ عند بطاقته.");return;}
-  sbRpc("unaizahpedia_check_member",{p_code:code}).then(function(d){
-    if(!d||!d.found){unzMemberMsg("هذا الرقم غير مسجل. تأكد أنك لصقت رقمك الخاص كاملًا، مو رقم الجوال.");$("sb-result").innerHTML="";return;}
-    if(sbStatusOf(d)!=="approved"){unzMemberMsg(sbEnterMessage(d));$("sb-result").innerHTML="";return;}
-    unzMemberMsg("أهلًا "+(d.name||"المشارك")+"، أنت مشارك معتمد.",true);
-    unzCloseEntryPanel();
-    unzOpenPassword(d.password_set===true?"reset":"set",{code:code,name:d.name});
+    unzEnterMemberMode(d.session_token,d.name,false,d.username||identifier);
   }).catch(function(e){unzMemberMsg(e.message);});
 }
 /* ---- استعادة الجلسة مع إعادة تحقق صامتة ---- */
 (function unzRestoreSession(){
   var s=unzLoadSession();if(!s)return;
   unzMember=s;unzShowBar();unzScanArticles();
-  sbRpc("unaizahpedia_check_member",{p_code:s.code}).then(function(d){
-    if(!unzMember||unzMember.code!==s.code)return;
-    if(d&&d.found&&sbStatusOf(d)==="approved"){
-      unzMember.name=d.name||unzMember.name;unzSaveSession();unzShowBar();return;
+  sbRpc("unaizahpedia_check_member_session",{p_token:s.sessionToken}).then(function(d){
+    if(!unzMember||unzMember.sessionToken!==s.sessionToken)return;
+    if(d&&d.found&&sbStatusOf(d)==="approved"&&d.must_change_password!==true){
+      unzMember.name=d.name||unzMember.name;unzMember.username=d.username||unzMember.username;unzSaveSession();unzShowBar();return;
     }
-    var t=!d||!d.found?"رقمك الخاص لم يعد مسجلًا، فخرجت من وضع المشارك.":
-      unzStatusNote(sbStatusOf(d),d.rejection_reason)+" فخرجت من وضع المشارك.";
-    unzExitMemberMode(t);
+    if(d&&d.must_change_password===true){unzExitMemberMode("لازم تغيّر كلمة سرك: ادخل باليوزر وكلمة السر التي أرسلها الأدمن وستفتح لك شاشة التغيير.");return;}
+    unzExitMemberMode((d&&d.message)||"انتهت جلسة المشارك، فخرجت من وضع المشارك.");
   }).catch(function(){/* لا اتصال: تبقى الجلسة والشريط كما هي */});
 })();
 window.__unzMember={enter:unzEnterMemberMode,exit:unzExitMemberMode,scan:unzScanArticles,
@@ -4336,10 +4269,6 @@ $("sb-create").addEventListener("click",function(){
 });
 $("sb-user-enter").addEventListener("click",function(){
   unzUserLogin($("sb-username").value.trim(),$("sb-password").value);
-});
-$("sb-enter").addEventListener("click",function(){
-  var code=sbNormCode($("sb-code").value); if(code)$("sb-code").value=code;
-  unzCodeLogin(code);
 });
 })();
 </script>
