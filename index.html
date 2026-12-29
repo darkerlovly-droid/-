@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="unaizahpedia-version" content="834-وضع-مشارك-29-12" />
+<meta name="unaizahpedia-version" content="834-شاشتان-30-12" />
 <meta name="description" content="موسوعة عنيزة Unaizah Encyclopedia — موسوعة عنيزة: تاريخها وأحياؤها ومزارعها القديمة وأسرها وتراثها، بالعربية والإنجليزية." />
 <link rel="icon" href="data:," />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2727,7 +2727,7 @@ function videosView(sub){
       '<h1 class="page-title serif"><span class="sec-ico">'+icon(ICONS.video)+'</span>'+
       L("فيديو عن عنيزة","A video about Unaizah")+'</h1>'+
       '<p class="page-desc">'+L("اضغط زر التشغيل، وبعد ظهور المشغّل اضغط زر التشغيل في وسطه لتشاهد هنا داخل موسوعة عنيزة دون فتح يوتيوب، وبعده ارجع بزر الرجوع إلى قائمة الفيديوهات. المشغّل يحتاج اتصالًا بالإنترنت. إن ظهرت داخل المشغّل رسالة أن التشغيل على مواقع أخرى معطّل من مالك الفيديو، فأخبرنا بنصها.","Press play, then press the play button in the centre of the player to watch here inside Unaizah Encyclopedia without opening YouTube, then return with the back button to the videos list. The player needs an internet connection. If the player shows that playback on other sites is disabled by the video owner, tell us its exact wording.")+'</p>'+
-      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-وضع-مشارك-29-12</p>'+
+      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-شاشتان-30-12</p>'+
       '<div id="video-player" style="position:relative;width:100%;max-width:56rem;margin:1rem auto;aspect-ratio:16/9;background:#000;border-radius:.8rem;overflow:hidden">'+
       '<button type="button" data-action="video-play" aria-label="'+esc(L("تشغيل الفيديو هنا داخل موسوعة عنيزة","Play the video here inside Unaizah Encyclopedia"))+'" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;color:#fff;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;padding:1rem;text-align:center">'+
       '<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;border-radius:50%;background:#c00;color:#fff;font-size:1.8rem;line-height:1">\u25B6</span>'+
@@ -2852,7 +2852,7 @@ function footerHtml(){
     L("محتوى موسوعة عنيزة محمي، ولا يجوز نسخه أو إعادة نشره دون إذن.",
       "Unaizah Encyclopedia content is protected and may not be copied or republished without permission.")+'</span>'+
     '<span class="foot-version">'+L("بصمة النسخة: ","Version fingerprint: ")+
-    '834-وضع-مشارك-29-12</span>'+
+    '834-شاشتان-30-12</span>'+
     '</div></footer>';
 }
 function bottomBarHtml(){
@@ -3739,13 +3739,22 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
 #sb-panel.open{display:block}
 #sb-card{max-width:560px;margin:24px auto;background:#fffdf7;color:#222;border-radius:16px;padding:20px;direction:rtl;text-align:right}
 #sb-card h2{margin:0 0 4px}#sb-card label{display:block;margin:10px 0;font-weight:600}
-#sb-card input[type=text],#sb-card input[type=email],#sb-card input[type=tel],#sb-card textarea,#sb-card select{
- width:100%;box-sizing:border-box;padding:10px;border:1px solid #bbb;border-radius:10px;font:inherit;margin-top:4px}
+#sb-card input[type=text],#sb-card input[type=email],#sb-card input[type=tel],#sb-card input[type=password],#sb-card textarea,#sb-card select{
+ width:100%;box-sizing:border-box;padding:12px;border:1px solid #bbb;border-radius:10px;font:inherit;font-size:16px;margin-top:4px;background:#fff;color:#222}
 #sb-card .sb-btn{width:100%;padding:12px;border:0;border-radius:12px;background:#146c43;color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 0}
 #sb-card .sb-ghost{background:#eee;color:#222}
 #sb-card .sb-code{font-size:1.3em;font-weight:800;text-align:center;letter-spacing:1px;background:#eef7f1;border-radius:12px;padding:12px;-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
 #sb-card .sb-copy-code{background:#fff;color:#146c43;border:2px solid #146c43}
 #sb-msg{white-space:pre-wrap}
+#sb-panel{box-sizing:border-box}
+#sb-card{box-sizing:border-box;width:100%}
+#sb-card .sb-big{padding:18px;font-size:1.2em;min-height:64px}
+#sb-card .sb-link{display:block;width:100%;background:none;border:0;color:#146c43;font:inherit;font-weight:700;text-decoration:underline;cursor:pointer;padding:10px;margin:4px 0;text-align:center}
+#sb-card .sb-screen-msg{white-space:pre-wrap;font-weight:700}
+#sb-card .sb-choice-sub{text-align:center;color:#555;margin:0 0 12px}
+#sb-card .sb-method-row{display:flex;gap:12px}
+#sb-card .sb-method-row label{flex:1;background:#eef7f1;border-radius:12px;padding:12px;text-align:center;cursor:pointer}
+#sb-card .sb-terms-check{font-weight:600;line-height:1.8}
 
 /* وضع المشارك: شريط ثابت + لوحة اقتراح/كلمة سر + زر تعديل بالمقالة */
 #unz-member-bar{position:fixed;top:0;left:0;right:0;z-index:9998;background:#146c43;color:#fff;direction:rtl;display:none;flex-wrap:wrap;align-items:center;gap:8px;padding:8px 12px;font:inherit;box-shadow:0 2px 10px rgba(0,0,0,.25)}
@@ -3786,32 +3795,53 @@ body.unz-member-on{padding-top:58px}
    <button class="sb-btn sb-ghost" id="sb-terms-cancel" type="button">رجوع / إلغاء</button>
   </div>
   <div id="sb-entry" style="display:none">
-  <h2>موسوعة عنيزة</h2><p>(شاشة دخول المشاركين)</p>
-  <h3>دخول بالجوال/الإيميل وكلمة السر</h3>
-  <p>اليوزر هو رقم جوالك إن سجلت بالجوال، أو إيميلك إن سجلت بالإيميل.</p>
-  <label>اليوزر (رقم الجوال أو الإيميل)<input type="text" id="sb-username" autocomplete="username" placeholder="05xxxxxxxx أو name@example.com"></label>
-  <label>كلمة السر<input type="password" id="sb-password" autocomplete="current-password"></label>
-  <button class="sb-btn" id="sb-user-enter" type="button">دخول بالجوال/الإيميل وكلمة السر</button>
-  <hr>
-  <h3>أول مرة؟ ادخل برقمك الخاص وعيّن كلمة سرك</h3>
-  <p>إن سبق عيّنت كلمة سرك ونسيتها، الدخول برقمك الخاص يعيد تعيينها.</p>
-  <label>رقمك الخاص<input type="text" id="sb-code" placeholder="UNZ-XXXXXXXXXXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" style="direction:ltr;text-align:center"></label>
-  <button class="sb-btn" id="sb-enter" type="button">دخول برقمي الخاص</button>
-  <hr>
-  <h3>مشارك جديد؟ سجّل طلبك</h3>
-  <div id="sb-new">
-   <label><input type="radio" name="sb-method" value="phone" checked> بالجوال (واتساب)</label>
-   <label><input type="radio" name="sb-method" value="email"> بالإيميل</label>
-   <label>الاسم الكامل<input type="text" id="sb-name" autocomplete="off"></label>
-   <label id="sb-phone-wrap">رقم الجوال<input type="tel" id="sb-phone" placeholder="05xxxxxxxx" inputmode="numeric"></label>
-   <label id="sb-email-wrap" style="display:none">الإيميل<input type="email" id="sb-email" placeholder="name@example.com"></label>
-   <label><input type="checkbox" id="sb-terms"> قرأت شروط النشر في موسوعة عنيزة وأوافق عليها (مساهمات المشاركين مقترحات تُنشر بعد موافقة الأدمن).</label>
-   <button class="sb-btn" id="sb-create" type="button">إنشاء وتوليد رقمي الخاص</button>
+  <div class="sb-screen" id="sb-screen-choice">
+   <h2>موسوعة عنيزة</h2>
+   <p class="sb-choice-sub">شاشة دخول المشاركين</p>
+   <button class="sb-btn sb-big" id="sb-choice-member" type="button">أنا مشارك</button>
+   <button class="sb-btn sb-big" id="sb-choice-first" type="button">أول مرة</button>
+   <button class="sb-btn sb-ghost" id="sb-close" type="button">إغلاق / رجوع</button>
   </div>
-  <p id="sb-msg" aria-live="polite"></p>
-  <div id="sb-result"></div>
-  <button class="sb-btn sb-ghost" id="sb-visitor" type="button">دخول كزائر (قراءة وبحث فقط)</button>
-  <button class="sb-btn sb-ghost" id="sb-close" type="button">إغلاق</button>
+  <div class="sb-screen" id="sb-screen-login" style="display:none">
+   <h2>أنا مشارك</h2>
+   <label>اليوزر (رقم الجوال أو الإيميل)<input type="text" id="sb-username" autocomplete="username" placeholder="05xxxxxxxx أو name@example.com"></label>
+   <label>كلمة السر<input type="password" id="sb-password" autocomplete="current-password"></label>
+   <button class="sb-btn sb-big" id="sb-user-enter" type="button">دخول</button>
+   <button class="sb-link" id="sb-forgot" type="button">نسيت كلمة سرك؟ ادخل برقمك الخاص</button>
+   <p class="sb-screen-msg" id="sb-msg-login" aria-live="polite"></p>
+   <button class="sb-btn sb-ghost" id="sb-login-back" type="button">رجوع</button>
+  </div>
+  <div class="sb-screen" id="sb-screen-first" style="display:none">
+   <h2>أول مرة</h2>
+   <button class="sb-btn sb-big" id="sb-first-code" type="button">عندي رقم خاص</button>
+   <button class="sb-btn sb-big" id="sb-first-new" type="button">مشارك جديد</button>
+   <button class="sb-btn sb-ghost" id="sb-first-back" type="button">رجوع</button>
+  </div>
+  <div class="sb-screen" id="sb-screen-code" style="display:none">
+   <h2>عندي رقم خاص</h2>
+   <p>ادخل برقمك الخاص لتعيين كلمة سرك أول مرة، أو إعادة تعيينها إن نسيتها.</p>
+   <label>رقمك الخاص<input type="text" id="sb-code" placeholder="UNZ-XXXXXXXXXXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" style="direction:ltr;text-align:center"></label>
+   <button class="sb-btn sb-big" id="sb-enter" type="button">متابعة</button>
+   <p class="sb-screen-msg" id="sb-msg-code" aria-live="polite"></p>
+   <button class="sb-btn sb-ghost" id="sb-code-back" type="button">رجوع</button>
+  </div>
+  <div class="sb-screen" id="sb-screen-new" style="display:none">
+   <h2>مشارك جديد</h2>
+   <div id="sb-new">
+    <label>الاسم الكامل<input type="text" id="sb-name" autocomplete="off"></label>
+    <div class="sb-method-row" role="group" aria-label="طريقة التواصل">
+     <label><input type="radio" name="sb-method" value="phone" checked> بالجوال (واتساب)</label>
+     <label><input type="radio" name="sb-method" value="email"> بالإيميل</label>
+    </div>
+    <label id="sb-phone-wrap">رقم الجوال<input type="tel" id="sb-phone" placeholder="05xxxxxxxx" inputmode="numeric"></label>
+    <label id="sb-email-wrap" style="display:none">الإيميل<input type="email" id="sb-email" placeholder="name@example.com"></label>
+    <label class="sb-terms-check"><input type="checkbox" id="sb-terms"> قرأت شروط النشر في موسوعة عنيزة وأوافق عليها (مساهمات المشاركين مقترحات تُنشر بعد موافقة الأدمن).</label>
+    <button class="sb-btn sb-big" id="sb-create" type="button">إنشاء الطلب</button>
+   </div>
+   <p class="sb-screen-msg" id="sb-msg-new" aria-live="polite"></p>
+   <div id="sb-result"></div>
+   <button class="sb-btn sb-ghost" id="sb-new-back" type="button">رجوع</button>
+  </div>
   </div>
  </div>
 </div>
@@ -3909,17 +3939,42 @@ function sbCopyCode(btn){var code=btn.getAttribute("data-copy-code")||"";functio
  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,fallback);}else fallback();}
 document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("[data-copy-code]"):null;if(b)sbCopyCode(b);});
 function $(id){return document.getElementById(id);}
-function msg(t){$("sb-msg").textContent=t||"";}
+var sbCodeBackTo="first";
+function sbShowScreen(name){
+  document.querySelectorAll(".sb-screen").forEach(function(el){
+    el.style.display=(el.id==="sb-screen-"+name)?"":"none";});
+  document.querySelectorAll(".sb-screen-msg").forEach(function(el){el.textContent="";});
+  var card=$("sb-card"); if(card&&card.scrollIntoView)card.scrollIntoView({block:"start"});
+}
+function msg(t){
+  var target=null;
+  document.querySelectorAll(".sb-screen").forEach(function(el){
+    if(el.style.display!=="none"){var m=el.querySelector(".sb-screen-msg");if(m)target=m;}});
+  if(target)target.textContent=t||"";
+}
 document.addEventListener("click",function(e){
   var t=e.target&&e.target.closest?e.target.closest("#sb-open-top"):null;
   if(t){$("sb-terms-screen").style.display="";$("sb-entry").style.display="none";
+    sbShowScreen("choice");
     $("sb-panel").classList.add("open");}});
 $("sb-agree").addEventListener("click",function(){
   $("sb-terms-screen").style.display="none";$("sb-entry").style.display="";
+  sbShowScreen("choice");
   $("sb-terms").checked=true;});
 $("sb-terms-cancel").addEventListener("click",function(){$("sb-panel").classList.remove("open");});
 $("sb-close").addEventListener("click",function(){$("sb-panel").classList.remove("open");});
-$("sb-visitor").addEventListener("click",function(){$("sb-panel").classList.remove("open");});
+$("sb-choice-member").addEventListener("click",function(){sbShowScreen("login");});
+$("sb-choice-first").addEventListener("click",function(){sbShowScreen("first");});
+$("sb-login-back").addEventListener("click",function(){sbShowScreen("choice");});
+$("sb-first-back").addEventListener("click",function(){sbShowScreen("choice");});
+$("sb-first-code").addEventListener("click",function(){sbCodeBackTo="first";sbShowScreen("code");});
+$("sb-first-new").addEventListener("click",function(){sbShowScreen("new");});
+$("sb-code-back").addEventListener("click",function(){sbShowScreen(sbCodeBackTo);});
+$("sb-new-back").addEventListener("click",function(){sbShowScreen("first");});
+$("sb-forgot").addEventListener("click",function(){sbCodeBackTo="login";sbShowScreen("code");});
+[$("sb-username"),$("sb-password")].forEach(function(el){
+  el.addEventListener("keydown",function(e){if(e.key==="Enter")$("sb-user-enter").click();});});
+$("sb-code").addEventListener("keydown",function(e){if(e.key==="Enter")$("sb-enter").click();});
 document.querySelectorAll('input[name="sb-method"]').forEach(function(r){
   r.addEventListener("change",function(){
     var v=document.querySelector('input[name="sb-method"]:checked').value;
@@ -3937,9 +3992,11 @@ function unzMemberMsg(t,ok){msg(t);}
 function unzCloseEntryPanel(){$("sb-panel").classList.remove("open");}
 function unzAfterExit(){}
 function unzGotoUserLogin(contact){
+  $("sb-terms-screen").style.display="none";$("sb-entry").style.display="";
+  sbShowScreen("login");
   if(contact)$("sb-username").value=contact;
+  msg("ادخل كلمة سرك للدخول كمشارك.");
   $("sb-password").focus();
-  $("sb-username").scrollIntoView({behavior:"smooth",block:"center"});
 }
 
 function unzNotice(t){var n=$("unz-member-notice");if(!n)return;
@@ -4180,7 +4237,7 @@ function unzRenderRegister(d,enteredName,contact){
       reason=d.rejection_reason||"",passSet=d.password_set===true;
   var note=unzStatusNote(st,reason);
   if(st==="approved"&&passSet)
-    note="أنت مشارك معتمد، وسبق عيّنت كلمة سرك. ادخل برقم جوالك أو إيميلك + كلمة سرك من قسم «دخول بالجوال/الإيميل وكلمة السر».";
+    note="أنت مشارك معتمد، وسبق عيّنت كلمة سرك. ادخل برقم جوالك أو إيميلك + كلمة سرك من شاشة «أنا مشارك».";
   unzMemberMsg(note+(code?" رقمك الخاص: "+code:""),st==="approved"||st==="pending");
   var html="";
   if(code){
@@ -4194,7 +4251,7 @@ function unzRenderRegister(d,enteredName,contact){
       html+='<p>'+sbEsc(note)+'</p>';
   }else if(st==="approved"&&passSet){
     html='<p>'+sbEsc(note)+'</p>'+
-      '<button class="sb-btn" id="unz-goto-login" type="button">دخول بالجوال/الإيميل وكلمة السر</button>';
+      '<button class="sb-btn" id="unz-goto-login" type="button">دخول كمشارك</button>';
   }else{
     html='<p>'+sbEsc(note)+'</p>';
   }
