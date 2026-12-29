@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="unaizahpedia-version" content="834-يوزر-وكلمة-سر-30-12" />
+<meta name="unaizahpedia-version" content="834-بلا-مصدر-صور-30-12" />
 <meta name="description" content="موسوعة عنيزة Unaizah Encyclopedia — موسوعة عنيزة: تاريخها وأحياؤها ومزارعها القديمة وأسرها وتراثها، بالعربية والإنجليزية." />
 <link rel="icon" href="data:," />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -1552,7 +1552,7 @@ function princeArticleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
   else html+='<p class="mt dim" style="line-height:2rem">'+L("متن هذه المقالة فارغ بعد.","This article's body is still empty.")+'</p>';
@@ -1609,7 +1609,7 @@ function photosHtml(){
       var t=(lang==="en")?ph.titleEn:ph.titleAr;
       var credit=(lang==="en")?("Photo: "+ph.authorEn+", "+ph.licenseEn+", Wikimedia Commons"):("تصوير: "+ph.authorAr+"، "+ph.licenseAr+"، ويكيميديا كومنز");
       return '<figure class="article-figure" data-photo-index="'+idx+'" style="margin:0;scroll-margin-top:1rem"><img src="'+ph.src+'" alt="'+esc(t)+'" loading="lazy" decoding="async" style="width:100%;height:auto;display:block">'+
-        '<figcaption>'+esc(t)+' — '+esc(credit)+' — <a href="'+esc(ph.source)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a></figcaption></figure>';
+        '<figcaption>'+esc(t)+' — '+esc(credit)+'</figcaption></figure>';
     }).join("")+'</div>';
   var remainingPhotos=LICENSED_PHOTOS.length-shownPhotos.length;
   if(remainingPhotos>0)html+='<div style="margin-top:1.25rem;text-align:center"><button type="button" class="more-btn" data-action="photos-more">'+
@@ -2218,7 +2218,7 @@ function landmarkArticleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
   html+='<section class="sources" aria-label="'+esc(L("المصادر","Sources"))+'">'+
@@ -2321,7 +2321,7 @@ function farmArticleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
   html+='<section class="sources" aria-label="'+esc(L("المصادر","Sources"))+'">'+
@@ -2426,7 +2426,7 @@ function heritageArticleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
   html+='<section class="sources" aria-label="'+esc(L("المصادر","Sources"))+'">'+
@@ -2557,7 +2557,7 @@ function hoodArticleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
   else html+='<p class="mt dim" style="line-height:2rem">'+L("متن هذه المقالة فارغ بعد.","This article's body is still empty.")+'</p>';
@@ -2609,7 +2609,7 @@ function figureArticleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
   else html+='<p class="mt dim" style="line-height:2rem">'+L("متن هذه المقالة فارغ بعد.","This article's body is still empty.")+'</p>';
@@ -2666,7 +2666,7 @@ function articleView(a,searchQuery){
     var cap=(lang==="en"&&a.imageCaption&&a.imageCaption.en)?a.imageCaption.en:
             ((a.imageCaption&&a.imageCaption.ar)||"");
     html+='<figure class="article-figure"><img src="'+a.image+'" alt="'+esc(cap||d.title)+
-      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+(a.imageSource?' — <a href="'+esc(a.imageSource)+'" target="_blank" rel="noopener noreferrer" class="ext-link">'+L("المصدر","Source")+'</a>':"")+'</figcaption>':"")+'</figure>';
+      '" loading="lazy" decoding="async">'+(cap?'<figcaption>'+esc(cap)+'</figcaption>':"")+'</figure>';
   }
   if(d.summary)html+='<p class="summary">'+renderRich(d.summary,summaryCtx)+'</p>';
   if(d.body)html+='<div class="body">'+renderBody(d.body,ctx)+'</div>';
@@ -2727,7 +2727,7 @@ function videosView(sub){
       '<h1 class="page-title serif"><span class="sec-ico">'+icon(ICONS.video)+'</span>'+
       L("فيديو عن عنيزة","A video about Unaizah")+'</h1>'+
       '<p class="page-desc">'+L("اضغط زر التشغيل، وبعد ظهور المشغّل اضغط زر التشغيل في وسطه لتشاهد هنا داخل موسوعة عنيزة دون فتح يوتيوب، وبعده ارجع بزر الرجوع إلى قائمة الفيديوهات. المشغّل يحتاج اتصالًا بالإنترنت. إن ظهرت داخل المشغّل رسالة أن التشغيل على مواقع أخرى معطّل من مالك الفيديو، فأخبرنا بنصها.","Press play, then press the play button in the centre of the player to watch here inside Unaizah Encyclopedia without opening YouTube, then return with the back button to the videos list. The player needs an internet connection. If the player shows that playback on other sites is disabled by the video owner, tell us its exact wording.")+'</p>'+
-      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-يوزر-وكلمة-سر-30-12</p>'+
+      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-بلا-مصدر-صور-30-12</p>'+
       '<div id="video-player" style="position:relative;width:100%;max-width:56rem;margin:1rem auto;aspect-ratio:16/9;background:#000;border-radius:.8rem;overflow:hidden">'+
       '<button type="button" data-action="video-play" aria-label="'+esc(L("تشغيل الفيديو هنا داخل موسوعة عنيزة","Play the video here inside Unaizah Encyclopedia"))+'" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;color:#fff;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;padding:1rem;text-align:center">'+
       '<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;border-radius:50%;background:#c00;color:#fff;font-size:1.8rem;line-height:1">\u25B6</span>'+
@@ -2852,7 +2852,7 @@ function footerHtml(){
     L("محتوى موسوعة عنيزة محمي، ولا يجوز نسخه أو إعادة نشره دون إذن.",
       "Unaizah Encyclopedia content is protected and may not be copied or republished without permission.")+'</span>'+
     '<span class="foot-version">'+L("بصمة النسخة: ","Version fingerprint: ")+
-    '834-يوزر-وكلمة-سر-30-12</span>'+
+    '834-بلا-مصدر-صور-30-12</span>'+
     '</div></footer>';
 }
 function bottomBarHtml(){
@@ -3895,7 +3895,7 @@ function sbFetch(path,opts){
     return r.text().then(function(t){ var d=null; try{d=t?JSON.parse(t):null;}catch(e){}
       if(!r.ok){ var m=(d&&(d.message||d.msg||d.error_description||d.hint))||("خطأ "+r.status);
         if(r.status===404||/Could not find the function/i.test(m))
-          m="الربط بانتظار خطوة واحدة: تشغيل ملف supabase-link.sql في SQL Editor بمشروع Supabase";
+          m="دالة غير موجودة بالخادم بعد: شغّل ملف supabase-fix-member-password.sql مرة واحدة في SQL Editor بمشروع Supabase ثم أعد المحاولة";
         throw new Error(m); }
       return d; }); }).catch(function(e){ if(e&&/fetch|network|load failed/i.test(e.message||""))
         throw new Error("تعذّر الاتصال بسب بيس من هنا. ادخل من المثبتة أو من موقع الموسوعة بالمتصفح، فمعاينة الملف داخل التطبيقات تمنع الاتصال.");
