@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="unaizahpedia-version" content="834-اشتراك-29-12" />
+<meta name="unaizahpedia-version" content="834-توقيف-وسلة-29-12" />
 <meta name="description" content="موسوعة عنيزة Unaizah Encyclopedia — موسوعة عنيزة: تاريخها وأحياؤها ومزارعها القديمة وأسرها وتراثها، بالعربية والإنجليزية." />
 <link rel="icon" href="data:," />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -2727,7 +2727,7 @@ function videosView(sub){
       '<h1 class="page-title serif"><span class="sec-ico">'+icon(ICONS.video)+'</span>'+
       L("فيديو عن عنيزة","A video about Unaizah")+'</h1>'+
       '<p class="page-desc">'+L("اضغط زر التشغيل، وبعد ظهور المشغّل اضغط زر التشغيل في وسطه لتشاهد هنا داخل موسوعة عنيزة دون فتح يوتيوب، وبعده ارجع بزر الرجوع إلى قائمة الفيديوهات. المشغّل يحتاج اتصالًا بالإنترنت. إن ظهرت داخل المشغّل رسالة أن التشغيل على مواقع أخرى معطّل من مالك الفيديو، فأخبرنا بنصها.","Press play, then press the play button in the centre of the player to watch here inside Unaizah Encyclopedia without opening YouTube, then return with the back button to the videos list. The player needs an internet connection. If the player shows that playback on other sites is disabled by the video owner, tell us its exact wording.")+'</p>'+
-      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-اشتراك-29-12</p>'+
+      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-توقيف-وسلة-29-12</p>'+
       '<div id="video-player" style="position:relative;width:100%;max-width:56rem;margin:1rem auto;aspect-ratio:16/9;background:#000;border-radius:.8rem;overflow:hidden">'+
       '<button type="button" data-action="video-play" aria-label="'+esc(L("تشغيل الفيديو هنا داخل موسوعة عنيزة","Play the video here inside Unaizah Encyclopedia"))+'" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;color:#fff;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;padding:1rem;text-align:center">'+
       '<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;border-radius:50%;background:#c00;color:#fff;font-size:1.8rem;line-height:1">\u25B6</span>'+
@@ -2852,7 +2852,7 @@ function footerHtml(){
     L("محتوى موسوعة عنيزة محمي، ولا يجوز نسخه أو إعادة نشره دون إذن.",
       "Unaizah Encyclopedia content is protected and may not be copied or republished without permission.")+'</span>'+
     '<span class="foot-version">'+L("بصمة النسخة: ","Version fingerprint: ")+
-    '834-اشتراك-29-12</span>'+
+    '834-توقيف-وسلة-29-12</span>'+
     '</div></footer>';
 }
 function bottomBarHtml(){
@@ -3743,7 +3743,8 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
  width:100%;box-sizing:border-box;padding:10px;border:1px solid #bbb;border-radius:10px;font:inherit;margin-top:4px}
 #sb-card .sb-btn{width:100%;padding:12px;border:0;border-radius:12px;background:#146c43;color:#fff;font:inherit;font-weight:700;cursor:pointer;margin:8px 0}
 #sb-card .sb-ghost{background:#eee;color:#222}
-#sb-card .sb-code{font-size:1.3em;font-weight:800;text-align:center;letter-spacing:1px;background:#eef7f1;border-radius:12px;padding:12px}
+#sb-card .sb-code{font-size:1.3em;font-weight:800;text-align:center;letter-spacing:1px;background:#eef7f1;border-radius:12px;padding:12px;-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
+#sb-card .sb-copy-code{background:#fff;color:#146c43;border:2px solid #146c43}
 #sb-msg{white-space:pre-wrap}
 </style>
 <div id="sb-panel" role="dialog" aria-label="شروط الاشتراك وشاشة دخول المشاركين">
@@ -3815,8 +3816,13 @@ function sbValid(method,contact){
   if(method==="email")return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(contact);
   return /^05\d{8}$/.test(contact.replace(/[\s-]/g,"")); }
 function sbChannel(method){ return method==="email"?"email":"whatsapp"; }
-var SB_STATUS={pending:"بانتظار موافقة الأدمن",approved:"معتمد",rejected:"مرفوض",suspended:"موقوف"};
+var SB_STATUS={pending:"بانتظار موافقة الأدمن",approved:"معتمد",rejected:"مرفوض",suspended:"موقوف مؤقتًا",deleted:"محذوف مؤقتًا"};
 
+function sbCopyBtn(code){return '<button class="sb-btn sb-copy-code" type="button" data-copy-code="'+sbEsc(code)+'">نسخ الرقم الخاص</button>';}
+function sbCopyCode(btn){var code=btn.getAttribute("data-copy-code")||"";function done(){btn.textContent="تم نسخ الرقم الخاص";setTimeout(function(){btn.textContent="نسخ الرقم الخاص";},2000);}
+ function fallback(){var ta=document.createElement("textarea");ta.value=code;ta.setAttribute("readonly","");ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.focus();ta.select();ta.setSelectionRange(0,code.length);try{document.execCommand("copy");done();}catch(e){btn.textContent="انسخ الرقم يدويًا";setTimeout(function(){btn.textContent="نسخ الرقم الخاص";},2500);}document.body.removeChild(ta);}
+ if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(code).then(done,fallback);}else fallback();}
+document.addEventListener("click",function(e){var b=e.target&&e.target.closest?e.target.closest("[data-copy-code]"):null;if(b)sbCopyCode(b);});
 function $(id){return document.getElementById(id);}
 function msg(t){$("sb-msg").textContent=t||"";}
 document.addEventListener("click",function(e){
@@ -3843,8 +3849,9 @@ $("sb-create").addEventListener("click",function(){
   if(!$("sb-terms").checked){msg("لازم توافق على شروط النشر أولًا.");return;}
   msg("جارٍ إرسال الطلب…");
   sbRpc("unaizahpedia_request_membership",{p_name:name,p_channel:sbChannel(m),p_identifier:contact})
-  .then(function(d){ msg(d.message||"وصل طلبك وبانتظار موافقة الأدمن.");
-    $("sb-result").innerHTML=d.code?'<div class="sb-code" dir="ltr">'+sbEsc(d.code)+'</div><p>هذا رقمك الخاص، احتفظ به. الدخول والاقتراح بعد موافقة الأدمن فقط، ولم يُرسل أي كود واتساب أو إيميل.</p>':""; })
+  .then(function(d){ msg((d.status==="suspended"?"اشتراكك موقوف مؤقتًا، راجع الأدمن.":d.status==="deleted"?"حسابك محذوف مؤقتًا، راجع الأدمن.":(d.message||"وصل طلبك وبانتظار موافقة الأدمن."))+(d.code?" رقمك الخاص: "+d.code:""));
+    $("sb-result").innerHTML=d.code?'<p><b>رقمك الخاص — احتفظ به:</b></p><div class="sb-code" dir="ltr">'+sbEsc(d.code)+'</div>'+sbCopyBtn(d.code)+'<p>الدخول والاقتراح بعد موافقة الأدمن فقط، ولم يُرسل أي كود واتساب أو إيميل.</p>':"";
+    if(d.code)$("sb-result").scrollIntoView({behavior:"smooth",block:"center"}); })
   .catch(function(e){msg(e.message);});
 });
 $("sb-enter").addEventListener("click",function(){
@@ -3854,11 +3861,13 @@ $("sb-enter").addEventListener("click",function(){
   sbRpc("unaizahpedia_check_member",{p_code:code}).then(function(d){
     if(!d.found){msg(d.message||"هذا الرقم غير مسجل.");$("sb-result").innerHTML="";return;}
     if(d.status!=="approved"){
-      msg("أهلًا "+d.name+"، حالتك: "+(SB_STATUS[d.status]||d.status)+
+      msg(d.status==="suspended"?"أهلًا "+d.name+"، اشتراكك موقوف مؤقتًا، راجع الأدمن.":d.status==="deleted"?"أهلًا "+d.name+"، حسابك محذوف مؤقتًا، راجع الأدمن.":
+        "أهلًا "+d.name+"، حالتك: "+(SB_STATUS[d.status]||d.status)+
         (d.rejection_reason?" — السبب: "+d.rejection_reason:"")+". الاقتراح بعد الموافقة فقط.");
       $("sb-result").innerHTML=""; return; }
     msg("أهلًا "+d.name+"، أنت مشارك معتمد.");
     $("sb-result").innerHTML=
+      '<p><b>رقمك الخاص — احتفظ به:</b></p><div class="sb-code" dir="ltr">'+sbEsc(code)+'</div>'+sbCopyBtn(code)+
       '<h3>اقترح إضافة أو تعديلًا</h3>'+
       '<label>النوع<select id="sb-prop-type"><option value="new">إضافة جديدة</option><option value="edit">تعديل على مقالة</option></select></label>'+
       '<label>العنوان<input type="text" id="sb-prop-title"></label>'+
