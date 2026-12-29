@@ -3894,8 +3894,7 @@ function sbFetch(path,opts){
     body:opts.body?JSON.stringify(opts.body):undefined}).then(function(r){
     return r.text().then(function(t){ var d=null; try{d=t?JSON.parse(t):null;}catch(e){}
       if(!r.ok){ var m=(d&&(d.message||d.msg||d.error_description||d.hint))||("خطأ "+r.status);
-        if(r.status===404||/Could not find the function/i.test(m))
-          m="دالة غير موجودة بالخادم بعد: شغّل ملف supabase-fix-member-password.sql مرة واحدة في SQL Editor بمشروع Supabase ثم أعد المحاولة";
+        m="رد الخادم "+r.status+(d&&d.code?" ("+d.code+")":"")+": "+m+((d&&d.details)?" — "+d.details:"")+((d&&d.hint)?" — "+d.hint:""); m=m.slice(0,500);
         throw new Error(m); }
       return d; }); }).catch(function(e){ if(e&&/fetch|network|load failed/i.test(e.message||""))
         throw new Error("تعذّر الاتصال بسب بيس من هنا. ادخل من المثبتة أو من موقع الموسوعة بالمتصفح، فمعاينة الملف داخل التطبيقات تمنع الاتصال.");
