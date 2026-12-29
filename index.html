@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light dark" />
-<meta name="unaizahpedia-version" content="834-توقيف-وسلة-29-12" />
+<meta name="unaizahpedia-version" content="834-دخول-رقم-29-12" />
 <meta name="description" content="موسوعة عنيزة Unaizah Encyclopedia — موسوعة عنيزة: تاريخها وأحياؤها ومزارعها القديمة وأسرها وتراثها، بالعربية والإنجليزية." />
 <link rel="icon" href="data:," />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -372,7 +372,7 @@ body.human-locked #app{display:none}
 #human-correct{background:#e4f2e4;color:var(--accent)}
 .human-noscript{margin:1.1rem 0 0;border:1px dashed var(--brass);border-radius:1rem;padding:.85rem 1rem;line-height:1.9;color:var(--text);background:var(--surface-alt);font-weight:600}
 </style>
-</head>
+<style id="unz-date-fix">.unz-date{unicode-bidi:isolate;direction:rtl;white-space:nowrap}</style></head>
 <body class="copy-protected human-locked">
 <div id="human-gate" role="dialog" aria-modal="true" aria-labelledby="human-title">
   <div class="human-card">
@@ -2727,7 +2727,7 @@ function videosView(sub){
       '<h1 class="page-title serif"><span class="sec-ico">'+icon(ICONS.video)+'</span>'+
       L("فيديو عن عنيزة","A video about Unaizah")+'</h1>'+
       '<p class="page-desc">'+L("اضغط زر التشغيل، وبعد ظهور المشغّل اضغط زر التشغيل في وسطه لتشاهد هنا داخل موسوعة عنيزة دون فتح يوتيوب، وبعده ارجع بزر الرجوع إلى قائمة الفيديوهات. المشغّل يحتاج اتصالًا بالإنترنت. إن ظهرت داخل المشغّل رسالة أن التشغيل على مواقع أخرى معطّل من مالك الفيديو، فأخبرنا بنصها.","Press play, then press the play button in the centre of the player to watch here inside Unaizah Encyclopedia without opening YouTube, then return with the back button to the videos list. The player needs an internet connection. If the player shows that playback on other sites is disabled by the video owner, tell us its exact wording.")+'</p>'+
-      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-توقيف-وسلة-29-12</p>'+
+      '<p class="card-meta">'+L("بصمة النسخة: ","Version fingerprint: ")+'834-دخول-رقم-29-12</p>'+
       '<div id="video-player" style="position:relative;width:100%;max-width:56rem;margin:1rem auto;aspect-ratio:16/9;background:#000;border-radius:.8rem;overflow:hidden">'+
       '<button type="button" data-action="video-play" aria-label="'+esc(L("تشغيل الفيديو هنا داخل موسوعة عنيزة","Play the video here inside Unaizah Encyclopedia"))+'" style="position:absolute;inset:0;width:100%;height:100%;border:0;background:#000;color:#fff;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.7rem;padding:1rem;text-align:center">'+
       '<span aria-hidden="true" style="display:inline-flex;align-items:center;justify-content:center;width:4.5rem;height:4.5rem;border-radius:50%;background:#c00;color:#fff;font-size:1.8rem;line-height:1">\u25B6</span>'+
@@ -2852,7 +2852,7 @@ function footerHtml(){
     L("محتوى موسوعة عنيزة محمي، ولا يجوز نسخه أو إعادة نشره دون إذن.",
       "Unaizah Encyclopedia content is protected and may not be copied or republished without permission.")+'</span>'+
     '<span class="foot-version">'+L("بصمة النسخة: ","Version fingerprint: ")+
-    '834-توقيف-وسلة-29-12</span>'+
+    '834-دخول-رقم-29-12</span>'+
     '</div></footer>';
 }
 function bottomBarHtml(){
@@ -3710,7 +3710,7 @@ function walk(root){
   var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
     if(done&&done.has(n))return NodeFilter.FILTER_REJECT;
     var p=n.parentNode; if(!p)return NodeFilter.FILTER_REJECT;
-    if(p.closest&&p.closest(".no-dateboth"))return NodeFilter.FILTER_REJECT;
+    if(p.closest&&p.closest(".no-dateboth,.unz-date"))return NodeFilter.FILTER_REJECT;
     var t=p.nodeName; if(t==="SCRIPT"||t==="STYLE"||t==="TEXTAREA"||t==="INPUT"||t==="CODE"||t==="OPTION")return NodeFilter.FILTER_REJECT;
     if(!/\d/.test(n.nodeValue))return NodeFilter.FILTER_REJECT;
     return NodeFilter.FILTER_ACCEPT;}});
@@ -3775,7 +3775,7 @@ if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",
    <button class="sb-btn" id="sb-create" type="button">إنشاء وتوليد رقمي الخاص</button>
   </div>
   <hr>
-  <label>عندي رقم خاص<input type="text" id="sb-code" placeholder="UNZ-XXXXXXXXXXXX" style="direction:ltr;text-align:center"></label>
+  <label>عندي رقم خاص<input type="text" id="sb-code" placeholder="UNZ-XXXXXXXXXXXX" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false" style="direction:ltr;text-align:center"></label>
   <button class="sb-btn" id="sb-enter" type="button">دخول برقمي الخاص</button>
   <p id="sb-msg" aria-live="polite"></p>
   <div id="sb-result"></div>
@@ -3809,7 +3809,9 @@ function sbFetch(path,opts){
         if(r.status===404||/Could not find the function/i.test(m))
           m="الربط بانتظار خطوة واحدة: تشغيل ملف supabase-link.sql في SQL Editor بمشروع Supabase";
         throw new Error(m); }
-      return d; }); });
+      return d; }); }).catch(function(e){ if(e&&/fetch|network|load failed/i.test(e.message||""))
+        throw new Error("تعذّر الاتصال بسب بيس من هنا. ادخل من المثبتة أو من موقع الموسوعة بالمتصفح، فمعاينة الملف داخل التطبيقات تمنع الاتصال.");
+      throw e; });
 }
 function sbRpc(fn,args){ return sbFetch("/rest/v1/rpc/"+fn,{method:"POST",body:args}); }
 function sbValid(method,contact){
@@ -3817,6 +3819,24 @@ function sbValid(method,contact){
   return /^05\d{8}$/.test(contact.replace(/[\s-]/g,"")); }
 function sbChannel(method){ return method==="email"?"email":"whatsapp"; }
 var SB_STATUS={pending:"بانتظار موافقة الأدمن",approved:"معتمد",rejected:"مرفوض",suspended:"موقوف مؤقتًا",deleted:"محذوف مؤقتًا"};
+function sbNormCode(raw){var s=String(raw==null?"":raw)
+  .replace(/[٠-٩]/g,function(c){return "٠١٢٣٤٥٦٧٨٩".indexOf(c);})
+  .replace(/[۰-۹]/g,function(c){return "۰۱۲۳۴۵۶۷۸۹".indexOf(c);})
+  .replace(/[​-‍﻿]/g,"").toUpperCase();
+  var m=s.match(/UNZ[^A-Z0-9]*([A-Z0-9]{12})/); if(m)return "UNZ-"+m[1];
+  var a=s.replace(/[^A-Z0-9]/g,"");
+  if(/^UNZ[A-Z0-9]{12}$/.test(a))return "UNZ-"+a.slice(3);
+  if(/^[A-Z0-9]{12}$/.test(a))return "UNZ-"+a;
+  return a;}
+function sbStatusOf(d){return String((d&&d.status)||"").trim().toLowerCase();}
+function sbEnterMessage(d){var name=(d&&d.name)||"المشارك",st=sbStatusOf(d);
+  if(st==="approved")return "أهلًا "+name+"، أنت مشارك معتمد. دخلت باسمك، وتقدر تقترح إضافة أو تعديلًا تحت.";
+  if(st==="suspended")return "أهلًا "+name+"، اشتراكك موقوف مؤقتًا، راجع الأدمن.";
+  if(st==="deleted")return "أهلًا "+name+"، حسابك محذوف مؤقتًا، راجع الأدمن.";
+  if(st==="rejected")return "أهلًا "+name+"، طلبك مرفوض"+(d.rejection_reason?" — السبب: "+d.rejection_reason:"")+". راجع الأدمن إن بغيت تعيد الطلب.";
+  if(st==="pending")return "أهلًا "+name+"، طلبك بانتظار موافقة الأدمن. الدخول والاقتراح بعد الموافقة فقط.";
+  return "أهلًا "+name+"، حالتك: "+(SB_STATUS[st]||st||"غير معروفة")+". راجع الأدمن.";}
+
 
 function sbCopyBtn(code){return '<button class="sb-btn sb-copy-code" type="button" data-copy-code="'+sbEsc(code)+'">نسخ الرقم الخاص</button>';}
 function sbCopyCode(btn){var code=btn.getAttribute("data-copy-code")||"";function done(){btn.textContent="تم نسخ الرقم الخاص";setTimeout(function(){btn.textContent="نسخ الرقم الخاص";},2000);}
@@ -3855,17 +3875,14 @@ $("sb-create").addEventListener("click",function(){
   .catch(function(e){msg(e.message);});
 });
 $("sb-enter").addEventListener("click",function(){
-  var code=$("sb-code").value.trim().toUpperCase();
+  var code=sbNormCode($("sb-code").value); if(code)$("sb-code").value=code;
   if(!code){msg("اكتب رقمك الخاص أولًا.");return;}
   msg("جارٍ التحقق…");
+  if(!/^UNZ-[A-Z0-9]{12}$/.test(code)){msg("الرقم الخاص ناقص أو غير صحيح الصيغة. الصقه كاملًا مثل UNZ-XXXXXXXXXXXX أو اضغط زر النسخ عند بطاقته.");return;}
   sbRpc("unaizahpedia_check_member",{p_code:code}).then(function(d){
-    if(!d.found){msg(d.message||"هذا الرقم غير مسجل.");$("sb-result").innerHTML="";return;}
-    if(d.status!=="approved"){
-      msg(d.status==="suspended"?"أهلًا "+d.name+"، اشتراكك موقوف مؤقتًا، راجع الأدمن.":d.status==="deleted"?"أهلًا "+d.name+"، حسابك محذوف مؤقتًا، راجع الأدمن.":
-        "أهلًا "+d.name+"، حالتك: "+(SB_STATUS[d.status]||d.status)+
-        (d.rejection_reason?" — السبب: "+d.rejection_reason:"")+". الاقتراح بعد الموافقة فقط.");
-      $("sb-result").innerHTML=""; return; }
-    msg("أهلًا "+d.name+"، أنت مشارك معتمد.");
+    if(!d||!d.found){msg("هذا الرقم غير مسجل. تأكد أنك لصقت رقمك الخاص كاملًا، مو رقم الجوال.");$("sb-result").innerHTML="";return;}
+    if(sbStatusOf(d)!=="approved"){msg(sbEnterMessage(d));$("sb-result").innerHTML="";return;}
+    msg(sbEnterMessage(d));
     $("sb-result").innerHTML=
       '<p><b>رقمك الخاص — احتفظ به:</b></p><div class="sb-code" dir="ltr">'+sbEsc(code)+'</div>'+sbCopyBtn(code)+
       '<h3>اقترح إضافة أو تعديلًا</h3>'+
@@ -3882,6 +3899,7 @@ $("sb-enter").addEventListener("click",function(){
       .then(function(r){msg(r.message||"وصل اقتراحك للأدمن.");mine(code);})
       .catch(function(e){msg(e.message);}); });
     mine(code);
+    $("sb-result").scrollIntoView({behavior:"smooth",block:"start"});
   }).catch(function(e){msg(e.message);});
 });
 function mine(code){
@@ -3898,5 +3916,45 @@ function mine(code){
 })();
 </script>
 
-</body>
+<script id="unz-date-fix-js">
+(function(){
+var MONTHS="يناير|فبراير|مارس|أبريل|ابريل|مايو|يونيو|يوليو|أغسطس|اغسطس|سبتمبر|أكتوبر|اكتوبر|نوفمبر|ديسمبر|محرم|صفر|ربيع الأول|ربيع الآخر|جمادى الأولى|جمادى الآخرة|رجب|شعبان|رمضان|شوال|ذو القعدة|ذو الحجة";
+var GREG="يناير|فبراير|مارس|أبريل|ابريل|مايو|يونيو|يوليو|أغسطس|اغسطس|سبتمبر|أكتوبر|اكتوبر|نوفمبر|ديسمبر";
+var HIJ="محرم|صفر|ربيع الأول|ربيع الآخر|جمادى الأولى|جمادى الآخرة|رجب|شعبان|رمضان|شوال|ذو القعدة|ذو الحجة";
+var S="\\d{1,2}-\\d{1,2} \\((?:"+MONTHS+")\\) \\d{3,4}(?:هـ)?";
+var RE=new RegExp("("+S+"(?:\\s+\\(?"+S+"\\)?)+|"+S+"|\\d{3,4}هـ \\(\\d{4}[–-]\\d{4}م\\)|\\d{4}(?:م)? \\(\\d{3,4}[–-]\\d{3,4}هـ\\)|\\(\\d{4}\\) \\(\\d{3,4}[–-]\\d{3,4}هـ\\)|\\d{1,2} (?:"+HIJ+") \\d{3,4}هـ \\(\\d{1,2} (?:"+GREG+") \\d{4}(?:م)?\\)|\\d{1,2} (?:"+GREG+") \\d{4}(?:م)? \\(\\d{1,2} (?:"+HIJ+") \\d{3,4}هـ\\))","g");
+var SRE=new RegExp(S,"g");
+function bdi(text){var e=document.createElement("bdi");e.className="unz-date";e.setAttribute("dir","rtl");e.textContent=text;return e;}
+function frag(match){
+ var outer=bdi("");var last=0,m;SRE.lastIndex=0;var found=false;
+ while((m=SRE.exec(match))!==null){found=true;
+   if(m.index>last)outer.appendChild(document.createTextNode(match.slice(last,m.index)));
+   outer.appendChild(bdi(m[0]));last=m.index+m[0].length;}
+ if(!found){outer.textContent=match;return outer;}
+ if(last<match.length)outer.appendChild(document.createTextNode(match.slice(last)));
+ return outer;}
+function wrapNode(node){
+ var text=node.nodeValue;RE.lastIndex=0;if(!RE.test(text))return;RE.lastIndex=0;
+ var f=document.createDocumentFragment(),last=0,m;
+ while((m=RE.exec(text))!==null){
+   if(m.index>last)f.appendChild(document.createTextNode(text.slice(last,m.index)));
+   f.appendChild(frag(m[0]));last=m.index+m[0].length;}
+ if(last<text.length)f.appendChild(document.createTextNode(text.slice(last)));
+ node.parentNode.replaceChild(f,node);}
+function scan(root){
+ if(!root||!document.body)return;
+ var walker=document.createTreeWalker(root,NodeFilter.SHOW_TEXT,{acceptNode:function(n){
+   var p=n.parentElement;if(!p)return NodeFilter.FILTER_REJECT;
+   if(p.closest("script,style,textarea,input,.unz-date"))return NodeFilter.FILTER_REJECT;
+   return NodeFilter.FILTER_ACCEPT;}});
+ var nodes=[];while(walker.nextNode())nodes.push(walker.currentNode);
+ nodes.forEach(wrapNode);}
+var busy=false;
+function run(){if(busy)return;busy=true;try{scan(document.body);}finally{busy=false;}}
+if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",run);else run();
+var timer=null;
+new MutationObserver(function(){if(busy)return;clearTimeout(timer);timer=setTimeout(run,180);})
+ .observe(document.documentElement,{childList:true,subtree:true});
+})();
+</script></body>
 </html>
